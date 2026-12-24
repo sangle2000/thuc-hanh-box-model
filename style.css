@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: sans-serif; }
+.page { width: 640px; margin: 0 auto; background: #f3e9dc; }
+
+.section-title { margin-top: 0; margin-bottom: 50px; }
+.note { margin-top: 0; margin-bottom: 20px; }
+
+.card {
+  display: inline-block;
+  width: 200px;
+  padding: 20px;
+  border: 2px solid #6b4226;
+  margin: 0 10px 12px 0;
+  vertical-align: top;
+}
+
+.search { width: 100%; padding: 12px; border: 1px solid #6b4226; }
